@@ -1,3 +1,16 @@
+### 固定倒计时固桌自用版本
+仅支持在`index.html`中手动输入倒计时时间
+
+**[点击这里在线访问Github Page](https://ssample17.github.io/ladybug/)**
+
+---
+---
+---
+
+以下为原版介绍
+
+---
+
 # Ladybug, Ladybug, Fly Away Home 中文汉化版
 
 **[点击这里在线访问Github Page](https://sylz25.github.io/ladybug/)**
