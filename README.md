@@ -1,7 +1,8 @@
 ### 固定倒计时固桌自用版本
-仅支持在`index.html`中手动输入倒计时时间
+1. 仅支持在`index.html`中手动调整倒计时时间
+2. 移除了卡通青蛙飘落效果
 
-**[点击这里在线访问Github Page](https://ssample17.github.io/ladybug/)**
+**[自用版神秘小网站](https://ssample17.github.io/ladybug/)**
 
 ---
 ---
